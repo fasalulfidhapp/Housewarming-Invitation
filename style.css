@@ -1,0 +1,608 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#e8d8d4;color:#51443e;font-family:"DM Sans",sans-serif;min-height:100vh;padding:28px 14px 50px;overflow-x:hidden}.invitation{width:min(100%,560px);margin:0 auto;position:relative}.panel{position:relative;background:rgba(250,243,239,.92);border:1px solid rgba(190,166,151,.35);border-radius:22px;margin:0 0 22px;padding:34px 26px;text-align:center;overflow:hidden;box-shadow:0 10px 28px rgba(90,64,52,.06)}.hero{padding:38px 22px 24px;background:linear-gradient(180deg,#f2e5df,#e9d8d3)}.arabic{font-family:serif;font-size:25px;color:#6c5144;margin:0 0 13px;letter-spacing:1px}.eyebrow{font-size:10px;letter-spacing:3px;font-weight:600;color:#88766b;margin:0 0 16px}.intro-line{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:17px;margin:0 0 13px;color:#7d6c61}.hero h1{font-family:"Cormorant Garamond",serif;font-size:clamp(27px,7vw,39px);letter-spacing:4px;font-weight:600;margin:10px 0 0;color:#51433d}.script-heading{font-family:"Great Vibes",cursive;font-size:38px;color:#9d8267;margin-top:-4px}.ornament{display:flex;align-items:center;justify-content:center;gap:12px;color:#b99b73;margin:12px auto 16px}.ornament span{height:1px;width:54px;background:linear-gradient(90deg,transparent,#b99b73)}.ornament span:last-child{transform:rotate(180deg)}.house-art{width:100%;max-width:410px;margin:0 auto -8px}.house-art svg{width:100%;height:auto;display:block}.welcome-card{position:relative;background:#f7eeeb;border-radius:22px;padding:24px 22px 30px;margin:0 auto;max-width:440px;box-shadow:0 5px 18px rgba(87,62,50,.05);border:1px solid #eee0d9}.welcome-card .eyebrow{margin-bottom:9px}.tiny-house{font-size:24px;color:#b3946b}.welcome-card h2,.dua-panel h2,.venue-panel h2,.schedule-panel h2{font-family:"Cormorant Garamond",serif;font-size:29px;font-weight:600;margin:5px 0;color:#57473f}.body-copy{font-family:"Cormorant Garamond",serif;font-size:17px;line-height:1.65;color:#77665c;margin:12px auto;max-width:390px}.family-blessing{font-family:"Cormorant Garamond",serif;font-size:16px;letter-spacing:2px;font-weight:600;margin:18px 0 4px}.muted{font-family:"Cormorant Garamond",serif;font-size:14px;font-style:italic;color:#99877b;margin:4px 0}.leaf-corners{position:absolute;left:14px;right:14px;bottom:2px;display:flex;justify-content:space-between;color:#80916e;font-size:31px;pointer-events:none}.sprig{position:absolute;color:#829476;font-size:55px;opacity:.7;top:18px}.sprig-left{left:9px;transform:rotate(-35deg)}.sprig-right{right:9px;transform:scaleX(-1) rotate(-35deg)}.dua-panel{padding-top:32px}.dua-icon{font-size:35px;color:#b18d5e;margin:4px}.arabic-small{font-size:21px;margin:0 0 6px}.sub-title{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:17px;color:#9a806d;margin:7px 0}.dua-panel .body-copy{max-width:370px}.botanical{font-size:25px;color:#809477;margin-top:12px}.countdown-panel{padding:28px 18px}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:390px;margin:20px auto 13px}.countdown div{background:#eee1dc;border:1px solid #dfcec5;border-radius:12px;padding:13px 4px 10px;box-shadow:0 3px 8px rgba(70,48,40,.04)}.countdown strong{display:block;font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;color:#59483f}.countdown span{font-size:9px;letter-spacing:1.5px;color:#907d70}.date-caption{font-family:"Cormorant Garamond",serif;font-size:14px;font-style:italic;color:#8d786b}.venue-panel{padding:32px 20px 24px}.pin{margin:0 auto 8px;border-radius:50%;background:#eee1dc;width:44px;height:44px;display:grid;place-items:center;color:#9b8067;font-size:23px}.address{font-family:"Cormorant Garamond",serif;font-size:16px;color:#806f64;line-height:1.5;margin:8px auto 16px;max-width:390px}.map-frame{height:240px;border-radius:14px;overflow:hidden;border:1px solid #d7c6bc;background:#e5d9d3}.map-frame iframe{width:100%;height:100%;border:0}.map-actions,.closing-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}.pill{border:0;border-radius:30px;padding:11px 17px;font-family:"DM Sans",sans-serif;font-size:10px;letter-spacing:1px;font-weight:600;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.pill.dark{background:#59634f;color:#fff}.pill.light{background:#f2e7e2;color:#78665b;border:1px solid #dfd0c8}.schedule-panel{padding:30px 18px}.schedule-panel h2{margin-top:-7px}.event-row{display:flex;align-items:center;text-align:left;gap:12px;padding:14px 12px;border:1px solid #eaded8;background:#f8f1ee;border-radius:14px;margin:10px 0}.event-icon{width:37px;height:37px;flex:none;border-radius:50%;display:grid;place-items:center;background:#eee1da;color:#9a8069;font-size:18px}.event-text{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}.event-text span{font-size:9px;letter-spacing:1.8px;color:#998679}.event-text strong{font-family:"Cormorant Garamond",serif;font-size:17px;font-weight:600;color:#57483f}.event-text small{font-family:"Cormorant Garamond",serif;font-size:13px;color:#8d7b70;line-height:1.3}.event-row em{font-size:9px;font-style:normal;background:#eee3dd;color:#927e70;border-radius:20px;padding:6px 8px;white-space:nowrap}.closing{text-align:center;padding:20px 15px 35px}.closing-arabic{font-size:29px;margin:10px}.signature{font-family:"Great Vibes",cursive;font-weight:400;font-size:38px;color:#806b60;margin:8px 0}.credit{font-size:9px;letter-spacing:2px;color:#aa988e;margin-top:30px}.credit span{color:#b76b67}.music-toggle{position:fixed;right:18px;top:18px;z-index:5;border:0;border-radius:50%;width:42px;height:42px;background:#77846b;color:white;font-size:21px;box-shadow:0 4px 14px #65584a33;cursor:pointer}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#4f5b48;color:white;padding:10px 17px;border-radius:24px;font-size:12px;opacity:0;pointer-events:none;transition:opacity .25s}#toast.show{opacity:1}.petals{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}.petal{position:absolute;top:-20px;width:7px;height:10px;background:#c7a56f;border-radius:80% 0 80% 0;opacity:.65;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) rotate(500deg)}}@media(min-width:700px){body{padding-top:45px}.invitation{width:min(100%,600px)}.panel{padding-left:38px;padding-right:38px}.hero{padding-left:30px;padding-right:30px}}@media(max-width:380px){.panel{padding-left:16px;padding-right:16px}.countdown{gap:5px}.countdown strong{font-size:25px}.countdown span{font-size:8px}.event-row{gap:8px;padding:11px 8px}.event-row em{display:none}}
+
+
+/* Scroll-triggered reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(34px);
+  transition: opacity 850ms ease, transform 850ms cubic-bezier(.2,.7,.2,1);
+  will-change: opacity, transform;
+}
+.reveal.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal.from-left { transform: translateX(-38px); }
+.reveal.from-left.reveal-visible { transform: translateX(0); }
+.reveal.from-right { transform: translateX(38px); }
+.reveal.from-right.reveal-visible { transform: translateX(0); }
+.reveal-scale { transform: translateY(22px) scale(.96); }
+.reveal-scale.reveal-visible { transform: translateY(0) scale(1); }
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 700ms ease, transform 700ms cubic-bezier(.2,.7,.2,1);
+}
+.reveal-stagger.reveal-visible > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-stagger.reveal-visible > *:nth-child(1) { transition-delay: 80ms; }
+.reveal-stagger.reveal-visible > *:nth-child(2) { transition-delay: 180ms; }
+.reveal-stagger.reveal-visible > *:nth-child(3) { transition-delay: 280ms; }
+.reveal-stagger.reveal-visible > *:nth-child(4) { transition-delay: 380ms; }
+.reveal-stagger.reveal-visible > *:nth-child(5) { transition-delay: 480ms; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal-stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* =================================
+   OPENING COVER PAGE
+================================= */
+
+body.cover-open {
+  overflow: hidden;
+}
+
+.cover-page {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  transition: opacity 0.9s ease, visibility 0.9s ease;
+}
+.cover-frame {
+  position: relative;
+  width: 100%;
+  max-width: 590px;
+  min-height: 94vh;
+
+  background: rgba(255,255,255,.3);
+
+  border: 1px solid #6B4536;
+  outline: 1px solid rgba(255,255,255,.3);
+  outline-offset: 7px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 35px 20px;
+  color: #3C251C;
+}
+
+.cover-arabic {
+  font-size: clamp(25px, 5vw, 38px);
+  margin-bottom: 18px;
+  line-height: 1.8;
+  color: #e9d9a8;
+}
+
+.cover-ornament {
+  color: #bda66f;
+  letter-spacing: 5px;
+  margin: 15px 0 25px;
+}
+
+.cover-house {
+  font-size: 42px;
+  margin: 5px 0 20px;
+}
+
+.cover-eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #bba978;
+  margin-bottom: 15px;
+}
+
+.cover-frame h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 8vw, 58px);
+  font-weight: 600;
+  line-height: 1;
+  color: #e7d5a0;
+  margin: 0;
+}
+
+.cover-subtitle {
+  font-family: 'Great Vibes', cursive;
+  font-size: 19px;
+  margin-top: 15px;
+  color: #e5d8bd;
+}
+
+.cover-family {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  margin-top: 10px;
+  color: #e9dfcf;
+}
+
+.cover-frame h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(17px, 4vw, 23px);
+  font-weight: 500;
+  margin: 5px 0 28px;
+  color: #eee2c7;
+}
+
+.open-invitation {
+  background: transparent;
+  border: 1px solid #bda66f;
+  color: #e7d5a0;
+
+  padding: 13px 28px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.open-invitation:hover {
+  background: #bda66f;
+  color: #102e24;
+}
+
+.invitation-locked {
+  display: none !important;
+}
+
+/* Cover opening animation */
+
+.cover-page.is-closing {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 480px) {
+  .cover-frame {
+    min-height: 92vh;
+    padding: 25px 12px;
+  }
+
+  .cover-eyebrow {
+    letter-spacing: 2px;
+    font-size: 9px;
+  }
+
+  .cover-ornament {
+    margin: 12px 0 20px;
+  }
+}
+
+
+
+/* COVER PAGE FONT COLORS - MATCH MAIN WEBSITE */
+
+.cover-arabic {
+    color: #6c5144 !important;
+}
+
+.cover-eyebrow {
+    color: #88766b !important;
+}
+
+.cover-frame h1 {
+    color: #51433d !important;
+}
+
+.cover-subtitle {
+    color: #9d8267 !important;
+}
+
+.cover-family {
+    color: #7d6c61 !important;
+}
+
+.cover-frame h2 {
+    color: #57473f !important;
+}
+
+.cover-ornament {
+    color: #b99b73 !important;
+}
+
+.open-invitation {
+    color: #78665b !important;
+    border-color: #b99b73 !important;
+}
+
+.open-invitation:hover {
+    background: #b99b73 !important;
+    color: #ffffff !important;
+}
+
+
+/* Exact supplied reference image used as the opening cover.
+   The original image's background, colors, and typography are preserved. */
+.cover-page {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: #eee5dc;
+  overflow: hidden;
+}
+.cover-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.cover-open-button {
+  position: absolute;
+  left: 52%;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 2;
+  background: rgba(255,255,255,.82);
+  color: #57473f !important;
+  border: 1px solid #b99b73 !important;
+  border-radius: 24px;
+  padding: 15px 20px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+.cover-open-button:hover {
+  background: #b99b73 !important;
+  color: #fff !important;
+}
+/* =================================
+   DUA SECTION FONT SIZE ADJUSTMENTS
+================================= */
+
+/* Increase Arabic dua size */
+.dua-panel .arabic-small {
+    font-size: 30px;
+    line-height: 2;
+    margin: 12px 0;
+}
+
+/* Reduce English meaning size */
+.dua-panel .body-copy {
+    font-size: 25px;
+    line-height: 1.7;
+}
+
+/* Quran reference size */
+.dua-panel .body-copy:last-of-type {
+    font-size: 14px;
+}
+.dua-panel .dua-meaning {
+    font-size: 14px;
+}
+
+.dua-panel .quran-reference {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 12px;
+    color: #99877b;
+    margin-top: 4px;
+}
+
+/* =================================
+   THIRD INVITATION PAGE
+================================= */
+
+.third-invitation-page {
+    width: min(100%, 560px);
+    min-height: 100vh;
+    margin: 0 auto 22px;
+    padding: 45px 25px;
+    background: #f7eeeb;
+    border: 1px solid rgba(190,166,151,.35);
+    border-radius: 22px;
+    box-shadow: 0 10px 28px rgba(90,64,52,.06);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.third-invitation-page .invitation-heading {
+    font-family: "Script Bold", cursive;
+    font-size: 30px;
+    color: #9d8267;
+    margin-bottom: 20px;
+}
+
+.third-invitation-page .invitation-message {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #77665c;
+    max-width: 420px;
+}
+
+.third-invitation-page .family-names {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    line-height: 1.8;
+    color: #57473f;
+    margin: 20px 0;
+}
+
+.third-invitation-page .invitation-details {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    line-height: 2;
+    color: #77665c;
+}
+
+.third-invitation-page .ornament {
+    margin: 20px auto;
+}
+
+
+/* Aesthetic Family Name Box */
+
+.family-name-box {
+    width: 100%;
+    max-width: 390px;
+    margin: 25px auto;
+    padding: 22px 15px;
+    border: 1px solid #b99b73;
+    outline: 1px solid rgba(185, 155, 115, 0.35);
+    outline-offset: 5px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 4px;
+    text-align: center;
+}
+
+.family-label {
+    font-family: "DM Sans", sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #a18472;
+    margin: 0 0 14px;
+    font-weight: 600;
+}
+
+.family-name-box .family-names {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 24px;
+    line-height: 1.6;
+    color: #57473f;
+    margin: 0;
+}
+
+.family-name-box .family-names p {
+    margin: 3px 0;
+}
+
+/* Decorative Three Heart Sticker */
+
+.family-name-box {
+    position: relative;
+    padding-right: 85px;
+}
+
+.heart-sticker {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.heart-sticker span {
+    display: block;
+    font-size: 43px;
+    line-height: 1;
+    transform: rotate(-8deg);
+}
+
+.heart-sticker span:nth-child(1) {
+    color: #dba17e;
+}
+
+.heart-sticker span:nth-child(2) {
+    color: #a96942;
+    transform: rotate(8deg);
+}
+
+.heart-sticker span:nth-child(3) {
+    color: #92947c;
+    transform: rotate(-5deg);
+}
+
+
+/* =====================================
+   ELEGANT HOUSEWARMING DETAILS DESIGN
+===================================== */
+
+.invitation-info {
+    width: 100%;
+    max-width: 460px;
+    margin: 25px auto;
+    padding: 10px 0;
+}
+
+.details-heading {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    letter-spacing: 4px;
+    color: #88766b;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Individual cards */
+
+.detail-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 130px;
+
+    margin: 22px auto;
+    padding: 15px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #fff9f0,
+        #f4e7d9
+    );
+
+    border: 1px solid #c9a77e;
+    border-radius: 28px;
+
+    box-shadow:
+        0 4px 12px rgba(100, 70, 45, 0.07),
+        inset 0 0 0 4px rgba(255,255,255,.4);
+}
+
+/* Decorative icon stickers */
+
+.detail-icon {
+    width: 105px;
+    min-width: 105px;
+    height: 95px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-right: 1px solid #c9a77e;
+    padding-right: 15px;
+}
+
+.detail-icon svg {
+    width: 82px;
+    height: 82px;
+    overflow: visible;
+}
+
+/* Text area */
+
+.detail-content {
+    flex: 1;
+    text-align: center;
+    min-width: 0;
+}
+
+.detail-label {
+    display: block;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 5px;
+
+    color: #85866b;
+    margin-bottom: 8px;
+}
+
+.detail-content h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(21px, 5vw, 30px);
+    font-weight: 500;
+
+    color: #574033;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.detail-content p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    font-style: italic;
+
+    color: #98745a;
+    margin: 5px 0 0;
+}
+
+/* Bottom decorative flourish */
+
+.details-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    margin: 25px auto;
+    color: #a77c55;
+    font-size: 24px;
+}
+
+.details-footer span:nth-child(2) {
+    color: #a96942;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 400px) {
+
+    .detail-card {
+        gap: 12px;
+        min-height: 115px;
+        padding: 12px;
+        border-radius: 22px;
+    }
+
+    .detail-icon {
+        width: 78px;
+        min-width: 78px;
+        height: 80px;
+        padding-right: 10px;
+    }
+
+    .detail-icon svg {
+        width: 65px;
+        height: 65px;
+    }
+
+    .detail-label {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .detail-content h3 {
+        font-size: 22px;
+    }
+
+    .detail-content p {
+        font-size: 16px;
+    }
+}
+
+/* Adjust invitation page height to its content */
+.third-invitation-page {
+    min-height: auto;
+    height: auto;
+    justify-content: flex-start;
+}
+
+/* Hide only the Ceremony Schedule page */
+.schedule-panel {
+    display: none !important;
+}

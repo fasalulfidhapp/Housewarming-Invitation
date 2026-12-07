@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b3025" />
+
+  <title>Housewarming Invitation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="cover-open">
+
+  <!-- =================================
+       OPENING COVER PAGE
+  ================================== -->
+
+  <section class="cover-page" id="coverPage" aria-label="Housewarming invitation cover">
+    <img class="cover-image" src="cover-reference.webp"
+      alt="Housewarming invitation cover with a warm beige woven background and elegant typography">
+    <button id="openInvitation" class="open-invitation cover-open-button">
+      OPEN INVITATION
+    </button>
+  </section>
+
+
+  <!-- EXISTING WEBSITE -->
+
+  <div class="petals" aria-hidden="true"></div>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music" title="Music">♫</button>
+
+
+  <main class="invitation invitation-locked" id="top">
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero panel">
+
+      <div class="sprig sprig-left">❧</div>
+      <div class="sprig sprig-right">❧</div>
+
+      <p class="arabic">
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+      </p>
+
+      <p class="eyebrow">
+        BY THE GRACE &amp; BLESSINGS OF ALLAH
+      </p>
+
+      <p class="intro-line">
+        With grateful hearts, we invite you to celebrate our
+      </p>
+
+      <h1>HOUSE WARMING</h1>
+
+      <div class="script-heading">Ceremony</div>
+
+      <div class="ornament">
+        <span></span> ✧ <span></span>
+      </div>
+
+      <div class="house-art" aria-label="Illustration of a beautiful home">
+
+        <svg viewBox="0 0 520 300" role="img" xmlns="http://www.w3.org/2000/svg">
+
+          <g fill="none" stroke="#71665f" stroke-width="5" stroke-linejoin="round">
+
+            <path d="M35 270V160L150 75 265 160V270Z" fill="#e6dcd4" />
+
+            <path d="M220 270V115L345 28 485 125V270Z" fill="#eee5de" />
+
+            <path d="M15 164L150 62 285 164M202 120L345 15 505 126" stroke-width="10" />
+
+            <path d="M35 179H265M220 139H485M35 270H485" />
+
+            <path d="M70 192H125V248H70ZM165 192H220V248H165Z" fill="#c9c0ba" />
+
+            <path d="M305 165H365V220H305ZM400 165H455V220H400Z" fill="#c9c0ba" />
+
+            <path d="M230 270V214Q265 175 300 214V270Z" fill="#c8b9ad" />
+
+            <path d="M245 270V220Q265 198 285 220V270" />
+
+            <path d="M140 75V42H170V91M330 28V4H360V20" />
+
+            <path d="M55 270V250H245V270M245 270V240H470V270" />
+
+            <path d="M20 164H280M205 120H495" stroke-width="3" />
+
+            <path d="M55 183L150 105 245 183M245 135L345 55 465 135" stroke-width="3" />
+
+            <path d="M90 192V248M105 192V248M185 192V248M200 192V248M325 165V220M340 165V220M420 165V220M435 165V220"
+              stroke-width="2" />
+
+          </g>
+
+          <g fill="#b79a72">
+            <circle cx="260" cy="205" r="4" />
+            <path d="M256 190h8v4h-8z" />
+          </g>
+
+        </svg>
+
+      </div>
+
+
+      <!-- WELCOME CARD -->
+
+      <div class="welcome-card">
+
+        <p class="eyebrow">WELCOME TO OUR NEW HOME</p>
+
+        <div class="tiny-house">⌂</div>
+
+        <h2>A Beautiful New Beginning</h2>
+
+        <div class="ornament small">
+          <span></span> ✧ <span></span>
+        </div>
+
+        <p id="welcomeMessage" class="body-copy"></p>
+
+        <p class="family-blessing">
+          HOUSEWARMING CELEBRATION
+        </p>
+
+        <p class="muted">
+          Your presence and prayers mean the world to us
+        </p>
+
+        <div class="leaf-corners">
+          <span>❧</span>
+          <span>❧</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- BAYT-UL-DUA SECTION -->
+
+    <section class="panel dua-panel">
+
+      <p class="eyebrow">IN THE NAME OF ALLAH, WE BEGIN</p>
+
+      <div class="dua-icon">⌂</div>
+
+      <h2>WASIYA PALACE</h2>
+
+      <p class="arabic arabic-small">
+        قَصْرُ وَصِيَّة
+      </p>
+
+      <p class="sub-title">
+        A Home of Prayers, Peace &amp; Blessings
+      </p>
+
+      <div class="ornament small">
+        <span></span> ✧ <span></span>
+      </div>
+
+      <p class="body-copy">
+        رَبِّ أَنْزِلْنِي مُنْزَلًا مُبَارَكًا وَأَنْتَ خَيْرُ الْمُنْزِلِينَ
+      </p>
+
+      <p class="body-copy dua-meaning">
+        "My Lord, let me land at a blessed landing place, for You are the best to accommodate."
+      </p>
+
+      <p class="quran-reference">
+        Quran 23:29
+      </p>
+
+      <div class="botanical">
+        ❧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ❧
+      </div>
+
+    </section>
+
+
+
+    <!-- THIRD PAGE: HOUSEWARMING INVITATION -->
+
+    <section class="third-invitation-page">
+
+      <p class="eyebrow">WITH JOY &amp; GRATITUDE</p>
+
+      <h2 class="invitation-heading">
+        Warm Light,Warm Hearts
+      </h2>
+
+      <p class="invitation-message">
+        With gratitude in our hearts and Allah's mercy upon us, we invite you to light up our new home with your
+        presence, your smiles, and your duas.
+      </p>
+
+      <div class="ornament">
+        <span></span> ✦ <span></span>
+      </div>
+
+
+      <div class="family-name-box">
+
+        <p class="family-label">OUR FAMILY</p>
+
+        <div class="family-names">
+          <p>Mr. Kunhimohammed</p>
+          <p>Mrs. Nadeera</p>
+          <p>Abinjas &amp; Fasalul Fidha</p>
+        </div>
+
+        <div class="heart-sticker">
+          <span>♥</span>
+          <span>♥</span>
+          <span>♥</span>
+        </div>
+
+      </div>
+
+
+      <div class="ornament">
+        <span></span> ✦ <span></span>
+      </div>
+
+    </section>
+
+    <!-- FOURTH PAGE: CELEBRATION DETAILS -->
+    <section class="third-invitation-page">
+
+
+      <div class="invitation-info">
+
+        <p class="details-heading">CELEBRATION DETAILS</p>
+
+        <!-- DATE CARD -->
+        <div class="detail-card">
+
+          <div class="detail-icon">
+            <svg viewBox="0 0 100 100">
+              <rect x="19" y="23" width="62" height="62" rx="9" fill="#92947c" />
+              <rect x="25" y="32" width="50" height="46" rx="4" fill="#f7eee5" />
+              <path d="M19 40H81" stroke="#92947c" stroke-width="5" />
+              <path d="M34 15V30M66 15V30" stroke="#745b43" stroke-width="6" stroke-linecap="round" />
+              <g fill="#a58a68">
+                <rect x="32" y="48" width="9" height="8" rx="2" />
+                <rect x="46" y="48" width="9" height="8" rx="2" />
+                <rect x="60" y="48" width="9" height="8" rx="2" />
+                <rect x="32" y="62" width="9" height="8" rx="2" />
+                <rect x="46" y="62" width="9" height="8" rx="2" />
+              </g>
+            </svg>
+          </div>
+
+          <div class="detail-content">
+            <span class="detail-label">DATE</span>
+            <h3>18 · 12 · 2026</h3>
+            <p>Friday</p>
+          </div>
+
+        </div>
+
+
+        <!-- TIME CARD -->
+        <div class="detail-card">
+
+          <div class="detail-icon">
+            <svg viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="35" fill="#eee0cf" stroke="#927451" stroke-width="5" />
+              <circle cx="50" cy="50" r="28" fill="none" stroke="#b79a72" stroke-width="1.5" />
+              <path d="M50 28V50L69 40" fill="none" stroke="#57473f" stroke-width="4" stroke-linecap="round" />
+              <circle cx="50" cy="50" r="4" fill="#57473f" />
+              <g stroke="#927451" stroke-width="2.5">
+                <path d="M50 19V24M50 76V81M19 50H24M76 50H81" />
+                <path d="M28 28L32 32M68 68L72 72" />
+              </g>
+            </svg>
+          </div>
+
+          <div class="detail-content">
+            <span class="detail-label">TIME</span>
+            <h3>5:00 PM</h3>
+            <p>Housewarming Celebration</p>
+          </div>
+
+        </div>
+
+
+        <!-- VENUE CARD -->
+        <div class="detail-card">
+
+          <div class="detail-icon">
+            <svg viewBox="0 0 100 100">
+              <path d="M50 89S19 54 19 38
+                         A31 31 0 1 1 81 38
+                         C81 54 50 89 50 89Z" fill="#92947c" />
+              <circle cx="50" cy="38" r="12" fill="#f7eee5" />
+              <ellipse cx="50" cy="91" rx="22" ry="5" fill="#b99b73" opacity=".7" />
+            </svg>
+          </div>
+
+          <div class="detail-content">
+            <span class="detail-label">VENUE</span>
+            <h3>Chettiyarammel</h3>
+            <p>Wandoor</p>
+          </div>
+
+        </div>
+
+        <div class="details-footer">
+          <span>❧</span> <span>♥</span> <span>❧</span>
+        </div>
+
+      </div>
+
+
+      <p class="muted">
+        Your presence will make our celebration more special.
+      </p>
+
+    </section>
+
+
+    <!-- COUNTDOWN SECTION -->
+
+    <section class="panel countdown-panel">
+
+      <p class="eyebrow">COUNTDOWN TO OUR NEW HOME</p>
+
+      <div class="countdown">
+
+        <div>
+          <strong id="days">00</strong>
+          <span>DAYS</span>
+        </div>
+
+        <div>
+          <strong id="hours">00</strong>
+          <span>HOURS</span>
+        </div>
+
+        <div>
+          <strong id="minutes">00</strong>
+          <span>MINUTES</span>
+        </div>
+
+        <div>
+          <strong id="seconds">00</strong>
+          <span>SECONDS</span>
+        </div>
+
+      </div>
+
+      <p class="date-caption" id="countdownCaption"></p>
+
+      <div class="ornament small">
+        <span></span> ✧ <span></span>
+      </div>
+
+    </section>
+
+
+    <!-- VENUE SECTION -->
+
+    <section class="panel venue-panel">
+
+      <p class="eyebrow">VENUE &amp; LOCATION</p>
+
+      <div class="pin">♧</div>
+
+      <h2 id="venueName"></h2>
+
+      <p class="arabic arabic-small">
+        بَيْتُ الدُّعَاء
+      </p>
+
+      <div class="ornament small">
+        <span></span> ✧ <span></span>
+      </div>
+
+      <p id="venueAddress" class="address"></p>
+
+      <div class="map-frame">
+        <iframe id="mapFrame" title="Event location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="map-actions">
+
+        <a id="directionsLink" class="pill dark" target="_blank" rel="noopener">
+          ➤ DIRECTIONS
+        </a>
+
+        <button id="copyAddress" class="pill light">
+          ▢ COPY ADDRESS
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- EVENT DETAILS -->
+
+    <section class="panel schedule-panel">
+
+      <p class="eyebrow">CEREMONY SCHEDULE</p>
+
+      <h2>Event Details</h2>
+
+      <div class="ornament small">
+        <span></span> ✧ <span></span>
+      </div>
+
+      <div class="event-row">
+
+        <div class="event-icon">▦</div>
+
+        <div class="event-text">
+          <span>DATE</span>
+          <strong id="eventDate"></strong>
+          <small>Housewarming Day</small>
+        </div>
+
+        <em id="weekday"></em>
+
+      </div>
+
+      <div class="event-row">
+
+        <div class="event-icon">◷</div>
+
+        <div class="event-text">
+          <span>TIME</span>
+          <strong id="eventTime"></strong>
+          <small>Housewarming Celebration</small>
+        </div>
+
+        <em>Welcome</em>
+
+      </div>
+
+      <div class="event-row">
+
+        <div class="event-icon">⌖</div>
+
+        <div class="event-text">
+          <span>VENUE</span>
+          <strong id="eventVenue"></strong>
+          <small id="eventAddress"></small>
+        </div>
+
+        <em>Location</em>
+
+      </div>
+
+    </section>
+
+
+    <!-- CLOSING SECTION -->
+
+    <section class="closing">
+
+      <p class="body-copy">
+        Your presence and prayers mean the world to us.
+      </p>
+
+      <p class="arabic closing-arabic">
+        إِنْ شَاءَ ٱللَّٰهُ
+      </p>
+
+      <p class="sub-title">Insha Allah</p>
+
+      <p class="muted">With Love,</p>
+
+      <h2 id="familyNames" class="signature"></h2>
+
+      <div class="ornament small">
+        <span></span> ✧ <span></span>
+      </div>
+
+      <div class="closing-actions">
+
+        <button class="pill light" id="shareButton">
+          ♧ SHARE
+        </button>
+
+        <a href="#top" class="pill dark">
+          ↑ BACK TO TOP
+        </a>
+
+      </div>
+
+      <p class="credit">
+        DESIGNED WITH <span>♥</span> BY GOINVITY-STYLE
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- TOAST -->
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+
+  <!-- BACKGROUND MUSIC -->
+
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="custom-song.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <!-- EXISTING JAVASCRIPT FILES -->
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+
+
+  <!-- COVER PAGE JAVASCRIPT -->
+
+  
+<!-- COVER PAGE JAVASCRIPT -->
+
+<script>
+  const openButton = document.getElementById("openInvitation");
+  const coverPage = document.getElementById("coverPage");
+  const invitation = document.getElementById("top");
+
+  openButton.addEventListener("click", function () {
+
+    // Show the invitation
+    invitation.classList.remove("invitation-locked");
+
+    // Start background music
+    const music = document.getElementById("backgroundMusic");
+
+    if (music) {
+      music.volume = 0.7;
+      music.play().catch(error => {
+        console.log("Music could not start:", error);
+      });
+    }
+
+    // Start cover animation
+    coverPage.classList.add("is-closing");
+
+    // Enable scrolling
+    document.body.classList.remove("cover-open");
+
+    // Remove cover after animation
+    setTimeout(function () {
+      coverPage.style.display = "none";
+    }, 900);
+
+  });
+</script>
+
+
+
+
+</body>
+
+</html>
