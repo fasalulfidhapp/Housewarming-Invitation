@@ -606,3 +606,9 @@ body.cover-open {
 .schedule-panel {
     display: none !important;
 }
+
+@media screen and (max-width: 600px) {
+  .cover-open-button {
+    bottom: max(35px, calc(env(safe-area-inset-bottom) + 20px));
+  }
+}
